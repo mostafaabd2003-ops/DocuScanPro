@@ -1,0 +1,10 @@
+PyQt5>=5.15
+opencv-python>=4.8
+Pillow>=10.0
+reportlab>=4.0
+numpy>=1.24
+ultralytics>=8.4
+lap>=0.5.12
+torch==2.8.0
+torchvision==0.23.0
+pyinstaller>=6.0

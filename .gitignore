@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+.venv312/
+.venv_ai/
+.venv_ai2/
+venv/
+env/
+
+# Local IDE/editor state
+.vs/
+.vscode/
+.idea/
+
+# Runtime/build output
+build/
+dist/
+output/
+*.log
+
+# Generated scans, debug outputs, and experiments
+.cache/
+runs/
+cropped_docs/
+final_id/
+final_result/
+dataset/
+edges.png
+final_id_ai.py
+test_*.py
+
+# Temporary/test models not needed by the final app
+yolo11n.pt
+best.pt
+model.onnx
+
+# Keep the selected production model in models/yolo_doc_v1.pt
